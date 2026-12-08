@@ -13,7 +13,7 @@ Articles appear here on the day they are published on the site (00:00 Tehran tim
 
 ## Published
 
-The series starts on 2026-12-10. The first article will appear here that day.
+The series started on 2026-12-08. Published articles appear here the day they go live on the site.
 
 ## License
 
