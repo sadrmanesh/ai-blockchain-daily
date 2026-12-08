@@ -13,7 +13,9 @@ Articles appear here on the day they are published on the site (00:00 Tehran tim
 
 ## Published
 
-The series started on 2026-12-08. Published articles appear here the day they go live on the site.
+| Day | Date | Track | English | فارسی |
+|---|---|---|---|---|
+| 1 | 2026-12-08 | AI | [Induction Heads and the Mechanistic Origin of In-Context Learning](https://mohammadnasser.com/en/daily/induction-heads-and-the-mechanistic-origin-of-in-context-learning) · [md](en/2026/001-induction-heads-and-the-mechanistic-origin-of-in-context-learning.md) | [سرهای القایی و منشأ سازوکاری یادگیری درون متنی](https://mohammadnasser.com/fa/daily/induction-heads-and-the-mechanistic-origin-of-in-context-learning) · [md](fa/2026/001-induction-heads-and-the-mechanistic-origin-of-in-context-learning.md) |
 
 ## License
 
