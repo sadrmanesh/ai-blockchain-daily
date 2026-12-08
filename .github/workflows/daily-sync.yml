@@ -20,6 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           token: ${{ secrets.DAILY_PUSH_TOKEN }}
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
@@ -33,3 +34,14 @@ jobs:
           GIT_COMMITTER_NAME: Naser Sadrmanesh
           GIT_COMMITTER_EMAIL: info.sadrmanesh@gmail.com
         run: node scripts/sync.mjs
+
+      - name: Mirror to GitLab
+        if: always()
+        continue-on-error: true
+        env:
+          GITLAB_PUSH_TOKEN: ${{ secrets.GITLAB_PUSH_TOKEN }}
+        run: |
+          if [ -z "$GITLAB_PUSH_TOKEN" ]; then echo "No GitLab token, skipping"; exit 0; fi
+          AUTH=$(printf 'oauth2:%s' "$GITLAB_PUSH_TOKEN" | base64 -w0)
+          echo "::add-mask::$AUTH"
+          git -c "http.https://gitlab.com/.extraheader=AUTHORIZATION: basic $AUTH" push https://gitlab.com/sadrmanesh/ai-blockchain-daily.git HEAD:refs/heads/main
