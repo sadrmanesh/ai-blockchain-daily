@@ -1,0 +1,35 @@
+name: Daily sync
+
+on:
+  schedule:
+    - cron: "10 21 * * *"   # 00:40 Tehran, shortly after the daily article goes live
+    - cron: "10 3 * * *"    # 06:40 Tehran, second pass if the first one found nothing
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.DAILY_PUSH_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Sync published articles
+        env:
+          PUSH_TOKEN: ${{ secrets.DAILY_PUSH_TOKEN }}
+          GIT_AUTHOR_NAME: Naser Sadrmanesh
+          GIT_AUTHOR_EMAIL: info.sadrmanesh@gmail.com
+          GIT_COMMITTER_NAME: Naser Sadrmanesh
+          GIT_COMMITTER_EMAIL: info.sadrmanesh@gmail.com
+        run: node scripts/sync.mjs
