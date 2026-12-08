@@ -86,10 +86,10 @@ function readme(days) {
     .join("\n");
   return `# AI and Blockchain Daily Research
 
-One research-grade essay a day for 365 days on AI, blockchain, and where they meet, written in English and Persian by [Mohammad Naser Sadrmanesh](https://mohammadnasser.com).
+One research-grade essay a day for 365 days (Join me for a year) on AI, blockchain, and where they meet, written in English and Persian by [Mohammad Naser Sadrmanesh](https://mohammadnasser.com).
 Each essay has a formal problem statement, definitions and notation, analysis, limitations and open questions, and verified references.
 
-هر روز یک بحث تخصصی و دانشگاهی درباره هوش مصنوعی، بلاکچین یا تلاقی آن ها، به فارسی و انگلیسی.
+هر روز یک بحث تخصصی و دانشگاهی درباره هوش مصنوعی، بلاکچین یا تلاقی آن ها، به فارسی و انگلیسی. یک سال با من همراه باشید.
 
 - Read on the site: [English](${SITE}/en/daily) · [فارسی](${SITE}/fa/daily)
 - Feeds: [RSS (en)](${SITE}/daily/en.xml) · [RSS (fa)](${SITE}/daily/fa.xml) · [JSON Feed](${SITE}/daily/feed.json)
@@ -159,7 +159,7 @@ function articlePage(it) {
 <body>
   <header class="top"><a class="brand" href="/">${fa ? "ناصر صدرمنش" : "Naser Sadrmanesh"}</a><span><a href="../../">${fa ? "پژوهش روزانه" : "Daily research"}</a> · <a href="${otherLocal}" hreflang="${fa ? "en" : "fa"}">${fa ? "English" : "فارسی"}</a></span></header>
   <main class="wrap">
-    <p class="meta"><bdi>${fa ? `روز ${d.day} از ۳۶۵` : `Day ${d.day} of 365`}</bdi> · <bdi>${d.date}</bdi> · <bdi>${esc(d.track)}</bdi> · <bdi>${esc(d.level)}</bdi></p>
+    <p class="meta"><bdi>${fa ? `روز ${d.day} از ۳۶۵` : `Day ${d.day} of 365`}</bdi> · <bdi>${d.date}</bdi> · <bdi>${esc(d.track)}</bdi> · <bdi>${esc(d.level)}</bdi> · <bdi>${fa ? "یک سال با من همراه باشید" : "Join me for a year"}</bdi></p>
     <h1>${esc(it.title)}</h1>
     <p class="origin">${fa ? `نسخه اصلی این مقاله در <a href="${url}">mohammadnasser.com</a> منتشر شده است.` : `Originally published on <a href="${url}">mohammadnasser.com</a>.`}</p>
     <div class="tldr"><b>${fa ? "خلاصه" : "TL;DR"}</b>${esc(it.summary)}</div>
@@ -194,7 +194,7 @@ function pagesIndex(days) {
   <header class="top"><a class="brand" href="/">Naser Sadrmanesh</a><a href="${SITE}/fa/daily" lang="fa">پژوهش روزانه</a></header>
   <main class="wrap">
     <h1>AI and Blockchain Daily Research</h1>
-    <p>One research-grade essay a day for 365 days, in English and Persian. The original articles live on <a href="${SITE}/en/daily">mohammadnasser.com</a>.</p>
+    <p>One research-grade essay a day for 365 days (Join me for a year · یک سال با من همراه باشید), in English and Persian. The original articles live on <a href="${SITE}/en/daily">mohammadnasser.com</a>.</p>
     <ul class="list">
 ${items}
     </ul>

@@ -1,9 +1,9 @@
 # AI and Blockchain Daily Research
 
-One research-grade essay a day for 365 days on AI, blockchain, and where they meet, written in English and Persian by [Mohammad Naser Sadrmanesh](https://mohammadnasser.com).
+One research-grade essay a day for 365 days (Join me for a year) on AI, blockchain, and where they meet, written in English and Persian by [Mohammad Naser Sadrmanesh](https://mohammadnasser.com).
 Each essay has a formal problem statement, definitions and notation, analysis, limitations and open questions, and verified references.
 
-هر روز یک بحث تخصصی و دانشگاهی درباره هوش مصنوعی، بلاکچین یا تلاقی آن ها، به فارسی و انگلیسی.
+هر روز یک بحث تخصصی و دانشگاهی درباره هوش مصنوعی، بلاکچین یا تلاقی آن ها، به فارسی و انگلیسی. یک سال با من همراه باشید.
 
 - Read on the site: [English](https://mohammadnasser.com/en/daily) · [فارسی](https://mohammadnasser.com/fa/daily)
 - Feeds: [RSS (en)](https://mohammadnasser.com/daily/en.xml) · [RSS (fa)](https://mohammadnasser.com/daily/fa.xml) · [JSON Feed](https://mohammadnasser.com/daily/feed.json)
