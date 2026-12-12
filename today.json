@@ -1,10 +1,10 @@
 {
-  "day": 4,
-  "date": "2026-12-11",
-  "slug": "byzantine-agreement-lower-bounds-on-rounds-and-messages",
-  "track": "Blockchain",
-  "title_en": "Byzantine Agreement: Lower Bounds on Rounds and Messages",
-  "title_fa": "توافق بیزانسی: کران پایین تعداد دور و پیام",
-  "url_en": "https://mohammadnasser.com/en/daily/byzantine-agreement-lower-bounds-on-rounds-and-messages",
-  "url_fa": "https://mohammadnasser.com/fa/daily/byzantine-agreement-lower-bounds-on-rounds-and-messages"
+  "day": 5,
+  "date": "2026-12-12",
+  "slug": "zkml-proving-neural-network-inference",
+  "track": "Intersection",
+  "title_en": "zkML: Proving Neural Network Inference",
+  "title_fa": "zkML: اثبات استنتاج شبکه عصبی",
+  "url_en": "https://mohammadnasser.com/en/daily/zkml-proving-neural-network-inference",
+  "url_fa": "https://mohammadnasser.com/fa/daily/zkml-proving-neural-network-inference"
 }
