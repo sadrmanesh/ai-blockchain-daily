@@ -1,10 +1,10 @@
 {
-  "day": 5,
-  "date": "2026-12-12",
-  "slug": "zkml-proving-neural-network-inference",
-  "track": "Intersection",
-  "title_en": "zkML: Proving Neural Network Inference",
-  "title_fa": "zkML: اثبات استنتاج شبکه عصبی",
-  "url_en": "https://mohammadnasser.com/en/daily/zkml-proving-neural-network-inference",
-  "url_fa": "https://mohammadnasser.com/fa/daily/zkml-proving-neural-network-inference"
+  "day": 6,
+  "date": "2026-12-13",
+  "slug": "in-context-learning-as-implicit-gradient-descent",
+  "track": "AI",
+  "title_en": "In-Context Learning as Implicit Gradient Descent",
+  "title_fa": "یادگیری درون متنی به مثابه گرادیان کاهشی ضمنی",
+  "url_en": "https://mohammadnasser.com/en/daily/in-context-learning-as-implicit-gradient-descent",
+  "url_fa": "https://mohammadnasser.com/fa/daily/in-context-learning-as-implicit-gradient-descent"
 }
