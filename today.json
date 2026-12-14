@@ -1,10 +1,10 @@
 {
-  "day": 6,
-  "date": "2026-12-13",
-  "slug": "in-context-learning-as-implicit-gradient-descent",
-  "track": "AI",
-  "title_en": "In-Context Learning as Implicit Gradient Descent",
-  "title_fa": "یادگیری درون متنی به مثابه گرادیان کاهشی ضمنی",
-  "url_en": "https://mohammadnasser.com/en/daily/in-context-learning-as-implicit-gradient-descent",
-  "url_fa": "https://mohammadnasser.com/fa/daily/in-context-learning-as-implicit-gradient-descent"
+  "day": 7,
+  "date": "2026-12-14",
+  "slug": "pbft-revisited-view-change-and-its-quadratic-cost",
+  "track": "Blockchain",
+  "title_en": "PBFT Revisited: View Change and Its Quadratic Cost",
+  "title_fa": "بازخوانی PBFT: تغییر نما و هزینه درجه دوم آن",
+  "url_en": "https://mohammadnasser.com/en/daily/pbft-revisited-view-change-and-its-quadratic-cost",
+  "url_fa": "https://mohammadnasser.com/fa/daily/pbft-revisited-view-change-and-its-quadratic-cost"
 }
